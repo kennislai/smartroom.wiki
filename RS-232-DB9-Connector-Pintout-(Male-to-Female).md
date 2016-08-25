@@ -1,0 +1,1 @@
+![RS-232-male-to-female-connector-pinout.jpg](https://bitbucket.org/repo/j856yq/images/3858885457-RS-232-male-to-female-connector-pinout.jpg)
