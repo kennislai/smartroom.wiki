@@ -1,1 +1,1 @@
-Welcome to the smartroom wiki!
+Welcome to the SmartRoom wiki!
